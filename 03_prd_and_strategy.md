@@ -8,59 +8,63 @@
 
 **Product Vision:**
 
-Help customer support teams use AI confidently by making every AI-generated decision transparent, traceable and easy to review.
+Help customer support teams use AI confidently by making every recommendation evidence-backed, traceable and easy to review.
 
-TrustTrack AI assists support teams in processing refund requests while keeping humans in control of important decisions.
+TrustTrack AI assists support teams in handling refund requests by analysing customer complaints, checking available evidence, identifying missing information and recommending the next action.
 
-Instead of simply generating answers, the product shows what the AI has completed, what evidence supports its recommendations, and what still requires attention.
+The product follows an evidence-first, human-in-the-loop approach rather than allowing AI to make consequential decisions independently.
 
 ## 2. Target User Segment
 
-**Primary Persona: Customer Support Team Leads**
-
-Customer Support Team Leads at mid-sized B2B and e-commerce companies who manage repetitive refund requests, customer escalations and support workflows.
+**Primary Persona:** Customer Support Team Leads at mid-sized e-commerce and B2B companies.
 
 ### User challenges
 
-- Handling a large volume of repetitive refund requests.
-- Spending time manually verifying AI-generated decisions.
-- Difficulty identifying incomplete or incorrect AI work.
-- Lack of clarity about why the AI made a particular recommendation.
-- Fear of financial mistakes caused by incorrect automated decisions.
+- Handling repetitive refund and escalation requests.
+- Spending time verifying AI-generated recommendations.
+- Difficulty identifying incomplete or unsupported AI decisions.
+- Lack of visibility into what AI has actually completed.
+- Risk of incorrect financial decisions caused by AI assumptions.
 
-### Core JTBD (Jobs To Be Done)
+### Core JTBD
 
-"When I use AI to handle repetitive refund requests, I want to see the evidence behind its recommendations and know which cases need my attention, so I can save time without losing control of important decisions."
+"When I use AI to handle repetitive refund requests, I want to understand the evidence behind its recommendations and identify what still needs verification, so I can save time without losing control of important decisions."
 
 ## 3. Problem Statement
 
-AI tools can categorise refund requests and generate recommendations quickly. However, a confident-looking answer does not necessarily mean the task has been completed correctly.
+AI tools can categorise refund requests and generate recommendations quickly. However, a confident-looking answer does not necessarily mean the decision is correct or supported by sufficient evidence.
 
-Missing information, incorrect assumptions and changing evidence can make AI-generated decisions unreliable.
+Customer complaints may contain missing details, disputed claims or insufficient visual evidence. AI may also make assumptions about refund amounts or report incomplete work as completed.
 
-Support teams therefore spend additional time checking results, correcting mistakes and verifying whether actions were actually completed.
+Support teams therefore spend additional time verifying information, correcting recommendations and checking workflow progress.
 
-**Our solution:** TrustTrack AI introduces a review-first workflow that makes AI decisions visible, tracks progress and allows users to correct recommendations before any important action is taken.
+**Our solution:** TrustTrack AI provides an evidence-first review workflow that analyses available information, identifies uncertainty, tracks progress and keeps consequential decisions under human control.
 
 ## 4. Proposed Core Features
 
-The product will focus on three features that can realistically be developed by one AI Engineer and one Full-Stack Engineer within four weeks.
+### Feature 1: Evidence-First Verification
 
-### Feature 1: Evidence-Backed AI Recommendations
+The system analyses refund complaints and identifies what evidence is needed before generating a recommendation.
 
-Every refund recommendation will display:
+For damaged-product requests:
 
-- Customer request and extracted details.
-- Suggested refund amount, if supported by the available information.
-- Evidence used to generate the recommendation.
-- Missing information or conflicting details.
-- AI confidence indicator and reason for uncertainty.
+1. Analyse the customer's complaint.
+2. Request photographs showing the reported damage.
+3. Analyse image clarity and visible damage.
+4. Compare submitted photographs with available product reference images where possible.
+5. Check the applicable return policy and eligibility conditions.
+6. Present the findings and recommendation to a human reviewer.
 
-**Expected outcome:** Users can understand why the AI made a recommendation instead of blindly trusting its output.
+**Possible outcomes:**
+- Evidence sufficient for human review.
+- Additional information required.
+- Escalation required.
+
+Image analysis is supporting evidence and cannot independently establish every type of product damage.
 
 ### Feature 2: Workflow Progress and Status Tracking
 
-Every refund request will have a visible status:
+Each refund request has a visible status:
 
 - Processing
 - Ready for Review
@@ -69,100 +73,93 @@ Every refund request will have a visible status:
 - Approved
 - Rejected
 
-The dashboard will also display completed, pending and failed requests.
+The dashboard displays completed, pending and failed requests.
 
-A request will only be marked completed when the required workflow step has actually been recorded. Generating a recommendation alone will not count as completing a refund.
-
-**Expected outcome:** Users can identify incomplete work and avoid false completion claims.
+Generating an AI recommendation alone does not count as completing a refund workflow.
 
 ### Feature 3: Human Review and Decision History
 
-Users will be able to:
+Users can:
 
-- Approve or reject an AI recommendation.
-- Edit an incorrect refund amount or classification.
-- Add missing information.
-- Re-run an assessment after receiving new evidence.
-- View previous recommendations and changes.
+- Approve or reject recommendations.
+- Edit incorrect refund amounts or classifications.
+- Request additional evidence.
+- Reassess a case after receiving new information.
+- View previous recommendations and corrections.
 
-The system will maintain an activity history containing the original recommendation, user correction, updated recommendation and final human decision.
+The activity history records the original recommendation, new evidence, updated recommendation and final human decision.
 
-**Expected outcome:** Users retain control over important decisions, and changes remain traceable.
+## 5. Anti-Roadmap: What We Will Not Build
 
-## 5. Anti-Roadmap: What We Will NOT Build
-
-To keep the product achievable within four weeks, the following features are deliberately excluded from the initial version.
-
-| Feature | Why we are not building it |
+| Feature | Reason for exclusion |
 |---|---|
-| Fully autonomous refund processing | Financial actions should remain under human control. |
-| Multi-channel integrations with every CRM and support platform | Integration complexity would exceed the available development time. |
-| Custom AI model training | An existing LLM with structured prompts is sufficient for the prototype. |
-| Advanced analytics and predictive forecasting | The initial priority is reliable workflow review, not complex business intelligence. |
-
-These features may be considered in later versions after validating the core product.
+| Fully autonomous refund processing | Financial actions require human control. |
+| Integrations with every CRM and support platform | Too much integration complexity for four weeks. |
+| Custom AI model training | Existing AI models are sufficient for the initial product. |
+| Advanced predictive analytics | The priority is reliable evidence review, not forecasting. |
 
 ## 6. Failure Handling Matrix
 
-The product must handle situations where AI output is incomplete, uncertain or potentially incorrect.
-
-| Failure scenario | UX pattern | Exact microcopy | Fallback | Feedback signal |
+| Failure scenario | UX pattern | Microcopy | Fallback | Feedback signal |
 |---|---|---|---|---|
-| Low confidence or unclear input | Highlight missing information and request clarification. | "I'm not confident about this request. Please review the missing details before proceeding." | Keep the request in Needs More Information. | Percentage of requests requiring clarification. |
-| Conflicting information | Display conflicting values side by side and block automatic approval. | "The payment amount and invoice amount do not match. Please verify the records." | Escalate to a human reviewer. | Number of conflicts detected and resolved. |
-| User overrides an AI recommendation | Allow editing and record the original and corrected decisions. | "Your correction has been saved. The previous AI recommendation is available in the activity history." | Save the human decision and prevent the old recommendation from silently replacing it. | Frequency of human corrections and repeated errors. |
-| High-stakes or irreversible action | Require explicit human approval before any financial action. | "Human approval required. No refund will be processed until you approve this request." | Block the action and send it for review. | Number of actions blocked without approval. |
-
-### Additional safety principles
-
-- AI must never claim that an action was completed unless the system confirms it.
-- Missing information must not be replaced with invented values.
-- Human corrections must be preserved in the activity history.
-- Refund approval and actual payment processing must remain separate steps.
+| Low confidence or unclear complaint | Highlight missing information. | "I'm not confident about this request. Please review the missing details." | Needs More Information. | Clarification rate. |
+| Conflicting information | Display conflicting values side by side. | "The payment amount and invoice amount do not match. Please verify the records." | Human escalation. | Conflict resolution rate. |
+| User overrides AI recommendation | Save correction and previous decision. | "Your correction has been saved. The previous recommendation remains available in the activity history." | Preserve human decision. | Human correction rate. |
+| High-stakes financial action | Require explicit approval. | "Human approval required. No refund will be processed until you approve this request." | Block unapproved action. | Unapproved actions blocked. |
+| Blurry or insufficient photographs | Assess image quality and request clearer evidence. | "We couldn't clearly assess the reported damage. Please upload a clearer photograph showing the affected area." | Reassess new evidence; escalate if still unclear. | Cases resolved after additional evidence. |
 
 ## 7. Four-Week Development Scope
 
-| Week | Development focus | Expected output |
+| Week | Focus | Expected output |
 |---|---|---|
-| Week 1 | UI, onboarding and refund request input | Working dashboard and request submission. |
-| Week 2 | AI integration and structured recommendation generation | Categorisation, evidence display and uncertainty handling. |
-| Week 3 | Review workflow, corrections and activity history | Human approval and traceable decision changes. |
-| Week 4 | Testing, error handling and deployment | Functional prototype ready for beta testing. |
+| Week 1 | Dashboard, request input and onboarding | Working request dashboard. |
+| Week 2 | AI analysis and evidence handling | Structured recommendations and uncertainty flags. |
+| Week 3 | Human review and decision history | Functional corrections and approval workflow. |
+| Week 4 | Testing, error handling and deployment | Working prototype ready for beta testing. |
 
 ### Team allocation
 
 **AI Engineer**
 - LLM integration and prompt design.
-- Structured output generation.
-- Confidence and uncertainty handling.
-- Testing AI recommendations.
+- Structured recommendation generation.
+- Uncertainty and evidence analysis.
+- Testing AI outputs.
 
 **Full-Stack Engineer**
-- Dashboard and user interface.
-- Backend and request management.
+- Dashboard and request management.
+- Evidence upload interface.
 - Review and approval workflow.
 - Activity history and deployment.
 
 ## 8. Success Criteria
 
-The initial product will be considered successful if:
+The initial product should allow users to:
 
-1. Users can submit a refund request and receive a structured recommendation.
-2. Users can identify missing information and conflicting evidence.
-3. Users can correct AI recommendations and view the decision history.
-4. No financial action can proceed without the required human approval.
-5. Users can understand the status of every submitted request.
+1. Submit a refund request and receive a structured assessment.
+2. Identify missing information and conflicting evidence.
+3. Review supporting evidence before making a decision.
+4. Correct AI recommendations and view decision history.
+5. Understand the status of every request.
+6. Prevent consequential actions without human approval.
 
-## 9. Product Strategy Summary
+## 9. Product Strategy
 
-TrustTrack AI is not designed to replace customer support professionals. It is designed to reduce the effort required to supervise AI-assisted workflows.
+TrustTrack AI is designed to reduce the effort required to supervise AI-assisted workflows, not replace customer support professionals.
 
-The initial product focuses on three principles:
+Its strategy is based on three principles:
 
-- **Visibility:** Show what AI has done and what remains incomplete.
-- **Accountability:** Make recommendations and corrections traceable.
-- **Human control:** Keep important decisions under human supervision.
+- **Evidence:** Recommendations should be supported by available information.
+- **Visibility:** Users should understand what AI has done and what remains incomplete.
+- **Control:** Consequential decisions should remain under human supervision.
 
-The product will initially operate as a review-first copilot rather than a fully autonomous automation system.
+The initial product will operate as a review-first copilot. Automation will be expanded only after the reliability of its recommendations and review process has been validated.
 
-This approach prioritises user trust and workflow reliability over the number of tasks automated.
+## 10. Design Rationale
+
+The evidence-first approach was chosen because a customer complaint alone may not establish whether a refund is justified.
+
+For damaged-product requests, the product first gathers supporting photographs, evaluates the available visual information and checks the applicable return policy.
+
+If the evidence is unclear, the customer gets an opportunity to provide additional information. If uncertainty remains, the case goes to a human reviewer.
+
+This approach balances operational efficiency, customer experience and decision reliability.
