@@ -145,3 +145,12 @@ The research suggests five opportunities:
 The research indicates that the challenge with AI-assisted workflows is not simply generating an answer or recommendation. Users also need to establish whether the result is accurate, whether the task was actually completed and whether the AI acted within the permissions given to it.
 
 These findings informed the direction of TrustTrack AI: a review-first workflow copilot focused on evidence, visibility, traceability and human control.
+
+## 10. How Research Shaped My Product Decisions
+One important learning from this research was that AI trust is not determined by how confidently a tool presents its answers. It depends on whether users can verify the information, understand the actions performed and identify what remains uncertain.
+This influenced three decisions in TrustTrack AI:
+- I chose an evidence-first approach so recommendations are supported by available information rather than generated from customer claims alone.
+- I introduced visible workflow progress and decision history so users can identify incomplete work and understand changes in AI recommendations.
+- I retained human approval for consequential decisions rather than allowing AI to independently execute them.
+
+My design approach is therefore to use AI for initial analysis and verification, while keeping users in control when evidence is insufficient or a decision carries financial consequences.
