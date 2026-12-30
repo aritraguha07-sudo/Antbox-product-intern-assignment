@@ -39,7 +39,7 @@ The prototype demonstrates the proposed review workflow using demonstration data
 |---|---|
 | [01 — User Research](01_user_research.md) | Research findings, user perspectives and product assumptions |
 | [02 — Competitive Teardown](02_competitive_teardown.md) | Comparison of Gemini and Claude on refund-triage tasks |
-| [03 — PRD and Failure Matrix](03_prd_and_strategy.md) | Product requirements, trade-offs and failure handling |
+| [03 — PRD and Strategy](03_prd_and_strategy.md) | Product requirements, trade-offs and failure handling |
 | [04 — Prototype](04_prototype.md) | Prototype workflows, screens and limitations |
 | [05 — Metrics and Experiment](05_metrics_and_experiment.md) | Success metrics, guardrails and rollout criteria |
 
