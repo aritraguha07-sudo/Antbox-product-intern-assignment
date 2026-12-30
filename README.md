@@ -50,7 +50,7 @@ TrustTrack-AI/
 ├── README.md
 ├── 01_user_research.md
 ├── 02_competitive_teardown.md
-├── 03_prd_and_failure_matrix.md
+├── 03_prd_and_strategy.md
 ├── 04_prototype.md
 ├── 05_metrics_and_experiment.md
 └── assets/
