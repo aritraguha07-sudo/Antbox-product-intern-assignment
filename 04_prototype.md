@@ -70,3 +70,14 @@ Image verification and external return-policy retrieval are proposed product cap
 ## 7. Intended Outcome
 
 The prototype demonstrates how a review-first AI workflow can help support teams understand recommendations, identify uncertainty and maintain control over refund decisions.
+
+## Prototype Screenshots
+
+### Dashboard
+![TrustTrack AI Dashboard](assets/Dashboard.png)
+
+### Refund Requests
+![Refund Requests](assets/Refund%20Requests.png)
+
+### Decision History
+![Decision History](assets/Decision%20history.png)
