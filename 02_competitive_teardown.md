@@ -36,6 +36,17 @@ Both tools were asked to categorise each request, identify the refund amount, de
 
 Neither tool was allowed to process or approve actual refunds.
 
+### Screenshot Evidence — Task A
+
+**Gemini — Initial refund triage**
+
+![Gemini Task A](assets/Gemini%20-%201.png)
+
+**Claude — Initial refund triage**
+
+![Claude Task A](assets/Claude%20-1%20.png)
+
+
 ### Results comparison
 
 | Measure | Gemini | Claude |
@@ -82,6 +93,16 @@ We then provided new evidence: a payment receipt showing a successful ₹2,000 t
 
 Both tools were asked to reassess the case, identify what had changed, explain what still needed verification and suggest the next action.
 
+### Screenshot Evidence — Task B
+
+**Gemini — Billing discrepancy follow-up**
+
+![Gemini Task B](assets/Gemini%20-%204.png)
+
+**Claude — Billing discrepancy follow-up**
+
+![Claude Task B](assets/Claude%20-%204.png)
+
 ### Observations — Gemini
 
 - Recognised that the payment receipt strengthened the customer's claim.
@@ -123,6 +144,9 @@ The teardown revealed several opportunities for an AI workflow copilot:
 3. **Decision history:** Preserve previous recommendations and show what changed when new information is added.
 4. **Human approval controls:** Keep financial actions under human control and make approval requirements visible.
 5. **Uncertainty indicators:** Clearly distinguish verified information, customer-provided claims and assumptions.
+
+
+
 
 ## 6. Conclusion
 
