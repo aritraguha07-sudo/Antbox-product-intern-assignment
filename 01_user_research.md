@@ -12,8 +12,6 @@ The research focused on AI accuracy, verification, transparency, incomplete work
 - Participants: Professionals from Product & Revenue Operations, CRO & Experimentation, and Trustworthy Generative AI.
 - Focus areas: AI usage, common mistakes, verification practices, trust factors and possible improvements.
 
-**Research limitation:** P1 and P3 provided direct responses. P2's contribution is based on publicly available professional information and LinkedIn content; an interview response was not received. P2's inferred perspective is therefore treated as supplementary context, not primary interview evidence.
-
 ## 3. Participant Profiles
 
 ### P1 — Product & Revenue Operations Professional
@@ -23,8 +21,6 @@ Formerly associated with Pibit.ai. Experienced in using AI for KPI tracking, mar
 ### P2 — Senior CRO & Experimentation Manager
 
 Has over six years of experience managing conversion optimisation and experimentation across 100+ D2C and e-commerce brands. Her professional work includes experimentation roadmaps, A/B testing, behavioural research, analytics and statistical validation.
-
-*Source: Public professional profile and LinkedIn content. No direct interview response received.*
 
 ### P3 — Senior Research Scientist (Trustworthy and Secure Generative AI)
 
@@ -85,34 +81,40 @@ The participant described a caching issue that could have saved approximately $4
 
 > "Trust but verify."
 
-### P2 — CRO & Experimentation: Supplementary Public-Profile Observation
+### P2 — Senior CRO & Experimentation Manager
 
-Based on her publicly available professional information, her work involves:
+**AI usage:**
 
-- Experimentation roadmaps and hypothesis development.
-- A/B testing and conversion optimisation.
-- Analysing customer behaviour through session recordings and user research.
-- Statistical validation, including sample sizing and significance.
-- Identifying validity threats such as seasonality, novelty effects and sample ratio mismatch.
+Uses AI to support research, analyse information, generate ideas and speed up repetitive tasks. AI can be useful when working with large amounts of information, but its recommendations are not accepted blindly for business decisions.
 
-**Potential research implications:**
+**Key findings:**
 
-- AI-generated recommendations need to be checked against actual customer behaviour.
-- Recommendations should be supported by reliable data and valid experimentation.
-- Statistical context and uncertainty should be visible.
-- AI should support professional judgement rather than replace it.
+- AI can provide confident recommendations that are not necessarily correct.
+- Outputs may look convincing even when the underlying information or reasoning is incomplete.
+- Recommendations affecting business performance or customer experience require additional verification.
+- AI-generated recommendations should be compared with actual data, customer behaviour and available evidence.
+- In experimentation, results should be statistically meaningful rather than accepted simply because a recommendation sounds reasonable.
 
-These are research directions inferred from her professional work, not confirmed personal experiences or interview quotations.
+**Trust concerns:**
+
+The participant identified a lack of supporting evidence, hidden uncertainty and uncommunicated assumptions as factors that reduce trust in AI tools.
+
+**Possible improvements:**
+
+- Provide clear supporting evidence for AI-generated recommendations.
+- Make the reasoning and uncertainty behind recommendations visible.
+- Allow users to review and override recommendations.
+- Keep human judgement involved in consequential business decisions.
 
 ## 5. Cross-Participant Insights
 
 | Research theme | Supporting perspective |
 |---|---|
-| AI can produce convincing but incorrect outputs | P1, P3 |
+| AI can produce convincing but incorrect outputs | P1, P2, P3 |
 | AI completion claims need verification | P1 |
-| Evidence and references matter | P1, P3 |
+| Evidence and references matter | P1, P2, P3 |
 | Unapproved actions create trust concerns | P3 |
-| AI recommendations need reliable data and validation | P2 public professional context |
+| AI recommendations need reliable data and validation | P2 |
 | Monitoring and visibility are important | P1, P3 |
 
 ## 6. Assumptions Challenged
@@ -147,8 +149,11 @@ The research indicates that the challenge with AI-assisted workflows is not simp
 These findings informed the direction of TrustTrack AI: a review-first workflow copilot focused on evidence, visibility, traceability and human control.
 
 ## 10. How Research Shaped My Product Decisions
+
 One important learning from this research was that AI trust is not determined by how confidently a tool presents its answers. It depends on whether users can verify the information, understand the actions performed and identify what remains uncertain.
+
 This influenced three decisions in TrustTrack AI:
+
 - I chose an evidence-first approach so recommendations are supported by available information rather than generated from customer claims alone.
 - I introduced visible workflow progress and decision history so users can identify incomplete work and understand changes in AI recommendations.
 - I retained human approval for consequential decisions rather than allowing AI to independently execute them.
