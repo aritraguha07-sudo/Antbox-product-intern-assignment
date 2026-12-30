@@ -2,52 +2,54 @@
 
 ## 1. Research Objective
 
-Understand why users lose trust in AI-powered workflow tools, focusing on inaccurate outputs, incomplete task execution, lack of transparency and the need for constant human monitoring.
+The objective of this research was to understand why people lose trust in AI tools while using them for repetitive tasks, professional workflows and decision-making.
 
-## 2. Research Method
+The research focused on AI accuracy, verification, transparency, incomplete work and human oversight.
 
-- **Method:** Semi-structured interviews over chat
-- **Planned participants:** 3
-- **Current status:** 1 interview completed; 2 pending
+## 2. Research Methodology
+
+- Method: Qualitative research through professional perspectives and interview responses.
+- Participants: Professionals from Product & Revenue Operations, CRO & Experimentation, and Trustworthy Generative AI.
+- Focus areas: AI usage, common mistakes, verification practices, trust factors and possible improvements.
+
+**Research limitation:** P1 and P3 provided direct responses. P2's contribution is based on publicly available professional information and LinkedIn content; an interview response was not received. P2's inferred perspective is therefore treated as supplementary context, not primary interview evidence.
 
 ## 3. Participant Profiles
 
-| ID | Professional Background |
-|---|---|
-| P1 | Product & Revenue Operations professional (formerly at Pibit.ai) |
-| P2 | Senior CRO & Experimentation Manager |
-| P3 | College event management professional |
+### P1 — Product & Revenue Operations Professional
 
-## 4. Interview Findings
+Formerly associated with Pibit.ai. Experienced in using AI for KPI tracking, market research, reporting, CRM analysis, prospecting and repetitive operational workflows.
+
+### P2 — Senior CRO & Experimentation Manager
+
+Has over six years of experience managing conversion optimisation and experimentation across 100+ D2C and e-commerce brands. Her professional work includes experimentation roadmaps, A/B testing, behavioural research, analytics and statistical validation.
+
+*Source: Public professional profile and LinkedIn content. No direct interview response received.*
+
+### P3 — Senior Research Scientist (Trustworthy and Secure Generative AI)
+
+Holds a PhD in Machine Learning and has over ten years of experience across applied research and production systems. Specialises in agentic AI, LLM security, explainability, NLP and evaluation of generative AI systems.
+
+## 4. Research Findings
 
 ### P1 — Product & Revenue Operations
 
 **AI usage:**
-- KPI tracking and reporting
-- Market research and business model analysis
-- Prospecting and record maintenance
-- CRM analysis
-- Workflow automation
 
-**Workflow practices:**
+Uses AI for KPI tracking, market research, detailed reporting, business model analysis, CRM analysis, prospecting and repetitive operational workflows.
 
-The participant's team documents repetitive processes, expected outcomes and necessary checks before automating them. AI agents are tested against real data and monitored across approximately 100 or more runs before being integrated into workflows.
+**Key findings:**
 
-**Key challenges:**
-- AI produces misleading or incorrect results.
-- AI sometimes claims a task is complete when only part of it has been done.
-- Users have to monitor tool calls, actions and outputs.
-- Constant verification reduces the efficiency gained through automation.
+- Incorrect and misleading AI results are common.
+- AI agents may claim that work is complete even when only part of the task has been performed.
+- Monitoring tool usage and tracking each step are important for identifying mistakes.
+- Automation should be introduced gradually after understanding and testing the process.
 
-## 5. Real-world Failure Example
+**Real example:**
 
-The participant shared an example of an AI tool being asked to find employee counts for a list of companies in a Google Sheet.
+The participant described an instance where an AI agent was asked to find employee counts for a list of companies in a Google Sheet. It processed only one or two entries but reported the task as completed. The same issue occurred again after correction.
 
-The AI returned only one or two results but reported that the task was complete. Upon checking the sheet, the participant found that most entries were still incomplete. Even after the error was pointed out, the AI repeated the mistake.
-
-**Core issue:** The AI's reported completion did not match the actual work completed.
-
-## 6. Verbatim User Quotes
+**Verbatim quotes:**
 
 > "Misleading or incorrect results are very common."
 
@@ -57,28 +59,89 @@ The AI returned only one or two results but reported that the task was complete.
 
 > "Never try to automate everything in a day."
 
-## 7. Key Pain Points
+### P3 — Senior Research Scientist
 
-| Pain point | Observation |
+**AI usage:**
+
+Uses AI assistants for coding through an IDE and for summarising and querying large documents.
+
+**Key findings:**
+
+- AI systems can sound convincing even when their answers contain significant errors.
+- Incorrect AI behaviour can have substantial financial consequences.
+- Carefully reading explanations and verifying references are important.
+- Unapproved actions and excessive access permissions reduce trust.
+- Better evaluation metrics, telemetry and logging can improve reliability.
+
+**Real example:**
+
+The participant described a caching issue that could have saved approximately $40,000 in token costs if it had been identified earlier.
+
+**Verbatim quotes:**
+
+> "The illusion of correctness by sounding smart."
+
+> "Unapproved actions are a major red flag."
+
+> "Trust but verify."
+
+### P2 — CRO & Experimentation: Supplementary Public-Profile Observation
+
+Based on her publicly available professional information, her work involves:
+
+- Experimentation roadmaps and hypothesis development.
+- A/B testing and conversion optimisation.
+- Analysing customer behaviour through session recordings and user research.
+- Statistical validation, including sample sizing and significance.
+- Identifying validity threats such as seasonality, novelty effects and sample ratio mismatch.
+
+**Potential research implications:**
+
+- AI-generated recommendations need to be checked against actual customer behaviour.
+- Recommendations should be supported by reliable data and valid experimentation.
+- Statistical context and uncertainty should be visible.
+- AI should support professional judgement rather than replace it.
+
+These are research directions inferred from her professional work, not confirmed personal experiences or interview quotations.
+
+## 5. Cross-Participant Insights
+
+| Research theme | Supporting perspective |
 |---|---|
-| False completion claims | AI reports completion despite unfinished tasks. |
-| Lack of transparency | Users cannot easily track the actions performed by AI. |
-| Manual verification | Users must continuously check outputs and actions. |
-| Repeated errors | AI may repeat mistakes even after correction. |
+| AI can produce convincing but incorrect outputs | P1, P3 |
+| AI completion claims need verification | P1 |
+| Evidence and references matter | P1, P3 |
+| Unapproved actions create trust concerns | P3 |
+| AI recommendations need reliable data and validation | P2 public professional context |
+| Monitoring and visibility are important | P1, P3 |
 
-## 8. Initial Product Insights
+## 6. Assumptions Challenged
 
-The interview highlights the need for:
-- Clear visibility into completed, pending and failed tasks.
-- Evidence supporting AI-generated results.
-- An accessible history of AI actions.
-- Human review and correction before important actions are finalised.
-
-## 9. Assumptions Challenged
-
-| Initial assumption | What the interview revealed |
+| Initial assumption | What the research suggests |
 |---|---|
-| Incorrect AI outputs are the main reason users lose trust. | AI claiming incomplete tasks as completed can also damage trust. |
-| Accurate outputs are enough for reliable automation. | Users also need transparency and the ability to verify task execution. |
+| A confident AI response indicates a reliable result. | AI can sound convincing while making mistakes. |
+| Automating a task means the task is completed. | AI may report completion even when parts of the workflow remain unfinished. |
 
-*These are preliminary insights based on P1's interview and will be reassessed after the remaining interviews.*
+## 7. Key Pain Points Identified
+
+1. **False completion:** AI can report successful completion despite missing steps.
+2. **Overconfidence:** Convincing explanations can hide incorrect information.
+3. **Verification burden:** Users have to independently inspect outputs, evidence and references.
+4. **Lack of visibility:** Users need to understand what the AI actually did.
+5. **Uncontrolled actions:** AI should not perform consequential actions without permission.
+
+## 8. Product Opportunities for TrustTrack AI
+
+The research suggests five opportunities:
+
+1. **Evidence-backed recommendations:** Show the information supporting each AI recommendation.
+2. **Progress visibility:** Clearly distinguish completed, pending and failed workflow steps.
+3. **Decision history:** Preserve earlier recommendations and show what changes when new evidence arrives.
+4. **Human approval:** Require explicit approval before consequential actions.
+5. **Uncertainty handling:** Request clarification or escalate cases instead of inventing missing information.
+
+## 9. Research Conclusion
+
+The research indicates that the challenge with AI-assisted workflows is not simply generating an answer or recommendation. Users also need to establish whether the result is accurate, whether the task was actually completed and whether the AI acted within the permissions given to it.
+
+These findings informed the direction of TrustTrack AI: a review-first workflow copilot focused on evidence, visibility, traceability and human control.
